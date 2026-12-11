@@ -34,7 +34,7 @@ A technical reference and step-by-step guide for recovering bricked or non-booti
 | **ANV15-41** | `ZYT.fd` | `V1.52` / `ZYT1` | `ZYT.fd` | ⏳ Not verified (firmware-extracted) |
 | **ANV15-42** | `ZYTA.fd` | `V1.26` / `ZYTA` | `ZYTA.fd` | ⏳ Not verified (firmware-extracted) |
 | **ANV15-A31** | `ZKB.fd` | `V1.05` / `ZKB` | `ZKB.fd` | ⏳ Not verified (firmware-extracted) |
-| **ANV16-41** | `anv16-41_1.05_bios.bin` | `V1.05` / `JH6FH` | `JH6FHx64.fd` | **✅ Verified (hardware-tested)** |
+| **ANV16-41** | `abobios.bin` | `V1.05` / `JH6FH` | `JH6FHx64.fd` | **✅ Verified (hardware-tested)** |
 | **ANV16-42** | `KH62H.bin` / `KH62H_1.11.bin`<br>`KH62K.bin` | `V1.11–V1.15` / `KH62H` (Phoenix)<br>`V1.15` / `KH62K` (Strix/Krackan) | `KH62Hx64.fd`<br>`KH62Kx64.fd` | ⏳ Not verified (firmware-extracted) |
 | **ANV16-61** | `KH62H.bin`<br>`KH62K.bin` | `V1.15` / `KH62H` (Phoenix)<br>`V1.15` / `KH62K` (Strix/Krackan) | `KH62Hx64.fd`<br>`KH62Kx64.fd` | ⏳ Not verified (firmware-extracted) |
 | **ANV16-A31** | `ZKPf.fd`<br>`ZKP2f.fd` | `V1.05` / `ZKP`<br>`V1.05` / `ZKP2` (Phoenix) | `ZKP.fd`<br>`ZKP2.fd` | ⏳ Not verified (firmware-extracted) |
