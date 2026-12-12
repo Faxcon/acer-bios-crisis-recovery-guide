@@ -181,7 +181,7 @@ If you successfully tested Crisis Recovery on one of the `Not verified` models a
 - **Confirmed Crisis Recovery filename and test result**
 
 **Community Discussion:**
-- Reddit Thread & User Reports: **[Acer Nitro V Crisis Recovery Guide Discussion](<[REDDIT_POST_URL](https://www.reddit.com/r/AcerNitro/comments/1yj3bid/guide_how_to_unbrick_acer_nitro_v15_v16_v16s_v17/)>)**
+- Reddit Thread & User Reports: **[Acer Nitro V Crisis Recovery Guide Discussion](https://www.reddit.com/r/AcerNitro/comments/1yj3bid/guide_how_to_unbrick_acer_nitro_v15_v16_v16s_v17/)**
 
 ---
 
